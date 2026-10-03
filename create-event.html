@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Create Events</title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="script.js"></script>
+    </head>
+    
+    <body>
+        
+        <nav class="navbar">
+        <a href="index.html" class= "nav-link">Home</a>
+        <a href="my-events.html" class= "nav-link">My Events</a> 
+        <a href="create-event.html" class= "nav-link">Create Event</a>    
+        </nav>
+        
+        <header class ="site-header">
+        <h1 class="page-title"> Create an Events</h1>
+            
+        <p class = "page-description"> 
+        Create your event and add its basic information </p>
+        </header>
+        <form class="event-form">
+        
+        <div> 
+        <label for="event-name">Event Name:</label>
+        <input type="text" id="event-name" name="event-name" required >
+        </div>
+            
+        <div class="form-group">
+            
+        <label for="event-type">Event Type:</label>
+        
+        <select id="event-type" name="event-type">
+                
+            <option value="">Select an event type</option>
+            <option value="birthday">Birthday</option>
+            <option value="graduation">Graduation</option>
+            <option value="wedding">Wedding</option>
+            <option value="other">Other</option>  
+                
+        </select> 
+            
+        </div>
+            
+        <div class="form-group">
+            
+        <label for="event-description">Event Description:</label>       
+        <textarea id="event-description" name="event-description" rows="0"></textarea>
+            
+        </div>
+        <div class="form-group">
+            
+        <label for=event-location>Location:</label>        
+        <input type="text" id="event-location" name="event-location">
+
+        </div>
+            
+        <div class="form-group">
+            
+        <label for="event-date">Date:</label>
+        <input type="date" id="event-date" name="event-date">
+            
+        </div>
+         
+        <div class="form-group">
+            
+        <label for="start-time">Start Time:</label>
+        <input type="time" id="start-time" name="start-time">
+            
+        </div>
+            
+        <div class="form-group">
+            
+        <label for="end-time">End Time:</label>
+        <input type="time" id="end-time" name="end-time">
+            
+        </div>
+            
+        <div class="form-group">
+            
+        <label for="event-budget">Budget:</label>
+        <input type="number" id="event-budget" name="event-budget" min="0">
+        </div>
+            
+        <div class="form-group">
+            
+        <label for="guest-count">Expected Number of Guests:</label>
+        <input type="number" id="guest-count" name="guest-count" min="1">
+            
+        </div>
+            
+        <div class="form-buttons">
+
+        <button type="submit" class="primary-button" id="save-button">Save & Create </button>
+        <button type="button" class="secondary-button" id="cancel-button">Cancel</button>
+        
+        </div>
+
+        
+        </form>
+        
+    </body>
+</html>
